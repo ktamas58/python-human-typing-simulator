@@ -66,9 +66,9 @@ def typing(file_path):
     time.sleep(1)
     print(estimate_typing_time(text))
     time.sleep(1)
-    print("Click in the typing field, starting in 10 sec . . .\n\nUse ESC to EXIT, or the right arrow key to PAUSE/Resume")
-    time.sleep(6)
-
+    print("Click in the typing field, starting in 10 sec . . .\n\n")
+    time.sleep(10)
+    print("Starting. . . Use ESC to EXIT, or the right arrow key to PAUSE/Resume")
 
 
 
@@ -114,10 +114,11 @@ def typing(file_path):
         if procent % 5 == 0 and procent != procentLog:
             print(f"Progress: {procent}% | {i}/{length}char", end="\r")
             procentLog = procent
-    
+    else:
+        print("\n[+] Writing successfull.")
+
     listener.stop()
 
 if __name__ == "__main__":
     filename = input("Enter the name of the TXT file (e.g., essay.txt): ")
     typing(filename)
-    print("\n[+] Writing successfull.")
